@@ -1,0 +1,604 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		BB2A1F6A2F8A111100A1B2C3 /* GoogleSignIn in Frameworks */ = {isa = PBXBuildFile; productRef = BB2A1F692F8A111100A1B2C3 /* GoogleSignIn */; };
+		BB4EDB482F23E193008317D5 /* Swinject in Frameworks */ = {isa = PBXBuildFile; productRef = BB4EDB472F23E193008317D5 /* Swinject */; };
+		BB4EDB9C2F24C158008317D5 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = BB4EDB9B2F24C158008317D5 /* FirebaseAuth */; };
+		BB4EDB9E2F24C158008317D5 /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = BB4EDB9D2F24C158008317D5 /* FirebaseCore */; };
+		BB4EDBA02F24C158008317D5 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = BB4EDB9F2F24C158008317D5 /* FirebaseFirestore */; };
+		BB4EEA7F2F279ABC008317D5 /* FirebaseDatabase in Frameworks */ = {isa = PBXBuildFile; productRef = BB4EEA7E2F279ABC008317D5 /* FirebaseDatabase */; };
+		BB8142832F4D40E6008AE4D8 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = BB8142822F4D40E6008AE4D8 /* GoogleService-Info.plist */; };
+		BB9F23CF2F41737800ACF5B3 /* FirebaseCrashlytics in Frameworks */ = {isa = PBXBuildFile; productRef = BB9F23CE2F41737800ACF5B3 /* FirebaseCrashlytics */; };
+		BBE6F0012F500A8100D6A111 /* ConfettiSwiftUI in Frameworks */ = {isa = PBXBuildFile; productRef = BBE6F0022F500A8100D6A111 /* ConfettiSwiftUI */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		BB8E5BAA2F385E64001CDE3B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BB4EDACE2F23C92B008317D5 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BB4EDAD52F23C92B008317D5;
+			remoteInfo = NinjaNight;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		BB4EDAD62F23C92B008317D5 /* NinjaNight.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = NinjaNight.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BB8142822F4D40E6008AE4D8 /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		BB8E5BA62F385E64001CDE3B /* NinjaNightTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = NinjaNightTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		BB4EDAD82F23C92B008317D5 /* NinjaNight */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = NinjaNight;
+			sourceTree = "<group>";
+		};
+		BB8E5BA72F385E64001CDE3B /* NinjaNightTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = NinjaNightTests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		BB4EDAD32F23C92B008317D5 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BBE6F0012F500A8100D6A111 /* ConfettiSwiftUI in Frameworks */,
+				BB4EEA7F2F279ABC008317D5 /* FirebaseDatabase in Frameworks */,
+				BB4EDB482F23E193008317D5 /* Swinject in Frameworks */,
+				BB4EDBA02F24C158008317D5 /* FirebaseFirestore in Frameworks */,
+				BB9F23CF2F41737800ACF5B3 /* FirebaseCrashlytics in Frameworks */,
+				BB4EDB9E2F24C158008317D5 /* FirebaseCore in Frameworks */,
+				BB4EDB9C2F24C158008317D5 /* FirebaseAuth in Frameworks */,
+				BB2A1F6A2F8A111100A1B2C3 /* GoogleSignIn in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BB8E5BA32F385E63001CDE3B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		BB4EDACD2F23C92B008317D5 = {
+			isa = PBXGroup;
+			children = (
+				BB8142822F4D40E6008AE4D8 /* GoogleService-Info.plist */,
+				BB4EDAD82F23C92B008317D5 /* NinjaNight */,
+				BB8E5BA72F385E64001CDE3B /* NinjaNightTests */,
+				BB4EDB9A2F24C158008317D5 /* Frameworks */,
+				BB4EDAD72F23C92B008317D5 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		BB4EDAD72F23C92B008317D5 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				BB4EDAD62F23C92B008317D5 /* NinjaNight.app */,
+				BB8E5BA62F385E64001CDE3B /* NinjaNightTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		BB4EDB9A2F24C158008317D5 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		BB4EDAD52F23C92B008317D5 /* NinjaNight */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BB4EDAE12F23C92B008317D5 /* Build configuration list for PBXNativeTarget "NinjaNight" */;
+			buildPhases = (
+				BB4EDAD22F23C92B008317D5 /* Sources */,
+				BB4EDAD32F23C92B008317D5 /* Frameworks */,
+				BB4EDAD42F23C92B008317D5 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				BB4EDAD82F23C92B008317D5 /* NinjaNight */,
+			);
+			name = NinjaNight;
+			packageProductDependencies = (
+				BB4EDB472F23E193008317D5 /* Swinject */,
+				BBE6F0022F500A8100D6A111 /* ConfettiSwiftUI */,
+				BB4EDB9B2F24C158008317D5 /* FirebaseAuth */,
+				BB4EDB9D2F24C158008317D5 /* FirebaseCore */,
+				BB4EDB9F2F24C158008317D5 /* FirebaseFirestore */,
+				BB4EEA7E2F279ABC008317D5 /* FirebaseDatabase */,
+				BB9F23CE2F41737800ACF5B3 /* FirebaseCrashlytics */,
+				BB2A1F692F8A111100A1B2C3 /* GoogleSignIn */,
+			);
+			productName = NinjaNight;
+			productReference = BB4EDAD62F23C92B008317D5 /* NinjaNight.app */;
+			productType = "com.apple.product-type.application";
+		};
+		BB8E5BA52F385E63001CDE3B /* NinjaNightTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BB8E5BAC2F385E64001CDE3B /* Build configuration list for PBXNativeTarget "NinjaNightTests" */;
+			buildPhases = (
+				BB8E5BA22F385E63001CDE3B /* Sources */,
+				BB8E5BA32F385E63001CDE3B /* Frameworks */,
+				BB8E5BA42F385E63001CDE3B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				BB8E5BAB2F385E64001CDE3B /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				BB8E5BA72F385E64001CDE3B /* NinjaNightTests */,
+			);
+			name = NinjaNightTests;
+			packageProductDependencies = (
+			);
+			productName = NinjaNightTests;
+			productReference = BB8E5BA62F385E64001CDE3B /* NinjaNightTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BB4EDACE2F23C92B008317D5 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					BB4EDAD52F23C92B008317D5 = {
+						CreatedOnToolsVersion = 26.0.1;
+					};
+					BB8E5BA52F385E63001CDE3B = {
+						CreatedOnToolsVersion = 26.0.1;
+						TestTargetID = BB4EDAD52F23C92B008317D5;
+					};
+				};
+			};
+			buildConfigurationList = BB4EDAD12F23C92B008317D5 /* Build configuration list for PBXProject "NinjaNight" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = BB4EDACD2F23C92B008317D5;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				BB4EDB462F23E193008317D5 /* XCRemoteSwiftPackageReference "Swinject" */,
+				BB4EDB7F2F23FCD4008317D5 /* XCRemoteSwiftPackageReference "Quick" */,
+				BB4EDB932F24B557008317D5 /* XCRemoteSwiftPackageReference "Nimble" */,
+				BB4EDB962F24B611008317D5 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+				BBE6F0032F500A8100D6A111 /* XCRemoteSwiftPackageReference "ConfettiSwiftUI" */,
+				BB2A1F682F8A111100A1B2C3 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = BB4EDAD72F23C92B008317D5 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				BB4EDAD52F23C92B008317D5 /* NinjaNight */,
+				BB8E5BA52F385E63001CDE3B /* NinjaNightTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		BB4EDAD42F23C92B008317D5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BB8142832F4D40E6008AE4D8 /* GoogleService-Info.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BB8E5BA42F385E63001CDE3B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		BB4EDAD22F23C92B008317D5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BB8E5BA22F385E63001CDE3B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		BB8E5BAB2F385E64001CDE3B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = BB4EDAD52F23C92B008317D5 /* NinjaNight */;
+			targetProxy = BB8E5BAA2F385E64001CDE3B /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		BB4EDADF2F23C92B008317D5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		BB4EDAE02F23C92B008317D5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 6.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		BB4EDAE22F23C92B008317D5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = NinjaNight/NinjaNight.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				GOOGLE_REVERSED_CLIENT_ID = "com.googleusercontent.apps.REPLACE_ME";
+				INFOPLIST_FILE = "NinjaNight-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.NinjaNight;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		BB4EDAE32F23C92B008317D5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = NinjaNight/NinjaNight.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				GOOGLE_REVERSED_CLIENT_ID = "com.googleusercontent.apps.REPLACE_ME";
+				INFOPLIST_FILE = "NinjaNight-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.NinjaNight;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		BB8E5BAD2F385E64001CDE3B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.NinjaNightTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/NinjaNight.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/NinjaNight";
+			};
+			name = Debug;
+		};
+		BB8E5BAE2F385E64001CDE3B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.NinjaNightTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/NinjaNight.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/NinjaNight";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		BB4EDAD12F23C92B008317D5 /* Build configuration list for PBXProject "NinjaNight" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BB4EDADF2F23C92B008317D5 /* Debug */,
+				BB4EDAE02F23C92B008317D5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BB4EDAE12F23C92B008317D5 /* Build configuration list for PBXNativeTarget "NinjaNight" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BB4EDAE22F23C92B008317D5 /* Debug */,
+				BB4EDAE32F23C92B008317D5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BB8E5BAC2F385E64001CDE3B /* Build configuration list for PBXNativeTarget "NinjaNightTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BB8E5BAD2F385E64001CDE3B /* Debug */,
+				BB8E5BAE2F385E64001CDE3B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		BB2A1F682F8A111100A1B2C3 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/google/GoogleSignIn-iOS.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 8.0.0;
+			};
+		};
+		BB4EDB462F23E193008317D5 /* XCRemoteSwiftPackageReference "Swinject" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Swinject/Swinject.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.10.0;
+			};
+		};
+		BB4EDB7F2F23FCD4008317D5 /* XCRemoteSwiftPackageReference "Quick" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Quick/Quick.git";
+			requirement = {
+				branch = main;
+				kind = branch;
+			};
+		};
+		BB4EDB932F24B557008317D5 /* XCRemoteSwiftPackageReference "Nimble" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Quick/Nimble.git";
+			requirement = {
+				branch = main;
+				kind = branch;
+			};
+		};
+		BB4EDB962F24B611008317D5 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.8.0;
+			};
+		};
+		BBE6F0032F500A8100D6A111 /* XCRemoteSwiftPackageReference "ConfettiSwiftUI" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/simibac/ConfettiSwiftUI.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 3.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		BB2A1F692F8A111100A1B2C3 /* GoogleSignIn */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BB2A1F682F8A111100A1B2C3 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignIn;
+		};
+		BB4EDB472F23E193008317D5 /* Swinject */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BB4EDB462F23E193008317D5 /* XCRemoteSwiftPackageReference "Swinject" */;
+			productName = Swinject;
+		};
+		BB4EDB9B2F24C158008317D5 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BB4EDB962F24B611008317D5 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		BB4EDB9D2F24C158008317D5 /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BB4EDB962F24B611008317D5 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+		BB4EDB9F2F24C158008317D5 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BB4EDB962F24B611008317D5 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		BB4EEA7E2F279ABC008317D5 /* FirebaseDatabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BB4EDB962F24B611008317D5 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseDatabase;
+		};
+		BB9F23CE2F41737800ACF5B3 /* FirebaseCrashlytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BB4EDB962F24B611008317D5 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCrashlytics;
+		};
+		BBE6F0022F500A8100D6A111 /* ConfettiSwiftUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BBE6F0032F500A8100D6A111 /* XCRemoteSwiftPackageReference "ConfettiSwiftUI" */;
+			productName = ConfettiSwiftUI;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = BB4EDACE2F23C92B008317D5 /* Project object */;
+}

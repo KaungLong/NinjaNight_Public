@@ -1,0 +1,17 @@
+.DS_Store
+/.build
+.idea/
+.agent/
+.agents/
+.claude/
+.gemini/
+xcuserdata/
+*.xcuserstate
+NinjaNight.xcodeproj/xcuserdata/
+NinjaNight.xcodeproj/project.xcworkspace/xcuserdata/
+DerivedData/
+.swiftpm/configuration/registries.json
+.swiftpm/xcode/package.xcworkspace/contents.xcworkspacedata
+.netrc
+Packages/**/.build/
+*.md
